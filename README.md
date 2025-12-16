@@ -74,5 +74,8 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=650&lines=Let%27s+Connect+and+Grow+Together+🚀;Learning%2C+Building%2C+and+Growing+Every+Day+📈;Turning+Data+into+Meaningful+Insights+📊;Learning+Today%2C+Creating+Tomorrow+🚀;Growing+with+Data+and+Machine+Learning+🤖📊" />
+  <img 
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2E8B57&center=true&vCenter=true&width=700&lines=Let%27s+Connect+and+Grow+Together;Learning%2C+Building%2C+and+Growing+Every+Day;Turning+Data+into+Meaningful+Insights;Learning+Today%2C+Creating+Tomorrow;Growing+with+Data+and+Machine+Learning" 
+    alt="Typing SVG" 
+  />
 </p>
