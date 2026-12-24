@@ -175,16 +175,6 @@ A multi-agent AI system designed to automate data analysis workflows and generat
 
 ---
 
-## 📈 GitHub Activity Graph
-
-<div align="center">
-
-[![Subrat's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=subrat398&bg_color=0d1117&color=00c2ff&line=00c2ff&point=ffffff&area=true&hide_border=true)](https://github.com/subrat398)
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
