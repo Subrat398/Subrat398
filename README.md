@@ -140,11 +140,9 @@ A multi-agent AI system designed to automate data analysis workflows and generat
 
 - Data Analytics & Data Science Training – QSpiders, Bengaluru
 - Artificial Intelligence Training – Acmegrade
-- Automation Testing Internship – TimesPro
-- Cybersecurity Virtual Internship – AICTE EduSkills
 - Placement Training Program – GeeksforGeeks
 - SQL for Data Analysis – Udemy
-- Power BI & SQL Micro Courses
+- Power BI & SQL Micro Courses - SkillCourse
 - Kaggle Certifications
 
 ---
