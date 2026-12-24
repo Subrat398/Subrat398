@@ -126,21 +126,6 @@ A multi-agent AI system designed to automate data analysis workflows and generat
 
 **Tech Stack:** Python, LangGraph, LLMs, Pandas, NumPy, SQL, FastAPI, Docker, Next.js.
 
----
-
-### 📂 Other Projects
-
-| Project | Technologies |
-|---|---|
-| 🚗 Used Car Price Prediction | Python, Pandas, Scikit-learn, Machine Learning |
-| 📈 Sales Performance Analysis Dashboard | Power BI, Excel |
-| 🎓 Student Performance Analysis | Python, Pandas, Matplotlib, Seaborn |
-| 🏦 Bank Management System | Python, OOP |
-| 🌽 Crop Maturity & Harvest Prediction | Python, Machine Learning, Remote Sensing |
-| 🎬 Amazon Prime Video Dashboard | Tableau |
-| 🏪 Retail Store Location Optimization | Tableau, Data Analytics |
-
----
 
 ## 🎓 Education
 
